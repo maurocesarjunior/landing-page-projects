@@ -17,7 +17,8 @@
 
 <br/>
 
-![Hero Preview](https://placehold.co/1200x600/0f172a/6366f1?text=Nexus+Landing+Page&font=raleway)
+<img width="1920" height="936" alt="image" src="https://github.com/user-attachments/assets/0a721787-34bc-4067-942a-1e15a0adf920" />
+
 
 </div>
 
@@ -112,7 +113,8 @@ The template includes three fully-built pages with consistent design, smooth scr
 
 <div align="center">
 
-![About Page](https://placehold.co/900x500/0f172a/ffffff?text=About+—+Story+%2B+Values+%2B+Team&font=raleway)
+<img width="1920" height="936" alt="image" src="https://github.com/user-attachments/assets/202f8941-92cb-45c3-934b-b9320639442f" />
+
 
 </div>
 
@@ -130,7 +132,8 @@ The template includes three fully-built pages with consistent design, smooth scr
 
 <div align="center">
 
-![Contact Page](https://placehold.co/900x500/0f172a/ffffff?text=Contact+—+Form+%2B+Info+%2B+FAQ&font=raleway)
+<img width="1920" height="936" alt="image" src="https://github.com/user-attachments/assets/b3658f50-0b3d-49dc-8ea3-d9bab8213cab" />
+
 
 </div>
 
