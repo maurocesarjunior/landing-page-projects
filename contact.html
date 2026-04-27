@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a Nexus. Estamos prontos para ouvir sobre seu negócio e criar a estratégia ideal para você.">
+  <title>Contato — Nexus</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+  ====================================================== -->
+  <nav class="nav" id="nav" aria-label="Navegação principal">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Nexus — Início">
+        <div class="nav__logo-icon" aria-hidden="true">N</div>
+        Nexus
+      </a>
+
+      <div class="nav__menu" role="navigation">
+        <a href="index.html" class="nav__link">Início</a>
+        <a href="about.html" class="nav__link">Sobre</a>
+        <a href="contact.html" class="nav__link">Contato</a>
+      </div>
+
+      <div class="nav__cta">
+        <a href="contact.html" class="btn btn--primary btn--sm">Fale Conosco</a>
+      </div>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__overlay" id="overlay" aria-hidden="true"></div>
+  <div class="nav__mobile" id="mobile-menu" role="navigation" aria-label="Menu mobile">
+    <a href="index.html" class="nav__link">Início</a>
+    <a href="about.html" class="nav__link">Sobre</a>
+    <a href="contact.html" class="nav__link">Contato</a>
+    <a href="contact.html" class="btn btn--primary">Fale Conosco</a>
+  </div>
+
+  <main class="page-content">
+
+    <!-- =====================================================
+         PAGE HERO
+    ====================================================== -->
+    <section class="page-hero" aria-label="Página de contato">
+      <div class="container">
+        <div class="page-hero__inner">
+          <span class="eyebrow">Fale Conosco</span>
+          <h1>Vamos conversar?</h1>
+          <p>Conte-nos sobre seu projeto. Nossa equipe entrará em contato em até 24 horas com uma proposta personalizada.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT LAYOUT
+    ====================================================== -->
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Form -->
+          <div class="animate-fade-up">
+            <div class="contact-form-card">
+              <h2 id="contact-title">Envie uma mensagem</h2>
+              <p>Preencha o formulário abaixo e retornaremos em breve.</p>
+
+              <!-- Success state -->
+              <div class="form-success" id="form-success" role="alert" aria-live="polite">
+                <div class="form-success__icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <h3>Mensagem enviada!</h3>
+                <p>Obrigado pelo contato. Nossa equipe responderá em até 24 horas.</p>
+              </div>
+
+              <!-- Form -->
+              <form id="contact-form" novalidate aria-label="Formulário de contato">
+
+                <div class="form-group">
+                  <label class="form-label" for="name">
+                    Nome completo <span aria-hidden="true" style="color: var(--error);">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="Seu nome"
+                    autocomplete="name"
+                    required
+                    aria-required="true"
+                    aria-describedby="name-error"
+                  >
+                  <span class="form-error" id="name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email">
+                    E-mail <span aria-hidden="true" style="color: var(--error);">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="seu@email.com"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                    aria-describedby="email-error"
+                  >
+                  <span class="form-error" id="email-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="phone">
+                    Telefone
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="(11) 99999-9999"
+                    autocomplete="tel"
+                    aria-describedby="phone-hint"
+                  >
+                  <span class="form-error" id="phone-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="subject">
+                    Assunto
+                  </label>
+                  <select id="subject" name="subject" class="form-control" aria-label="Selecione o assunto">
+                    <option value="" disabled selected>Selecione um assunto</option>
+                    <option value="design">Design UI/UX</option>
+                    <option value="dev">Desenvolvimento Web</option>
+                    <option value="marketing">Marketing Digital</option>
+                    <option value="seo">SEO & Performance</option>
+                    <option value="branding">Branding & Identidade</option>
+                    <option value="consultoria">Consultoria Estratégica</option>
+                    <option value="outro">Outro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="message">
+                    Mensagem <span aria-hidden="true" style="color: var(--error);">*</span>
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-control"
+                    placeholder="Conte-nos sobre seu projeto, seus objetivos e como podemos ajudar..."
+                    required
+                    aria-required="true"
+                    aria-describedby="message-error"
+                  ></textarea>
+                  <span class="form-error" id="message-error" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg" style="width: 100%; justify-content: center;">
+                  Enviar Mensagem
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9z"/></svg>
+                </button>
+
+              </form>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="contact-info animate-fade-up delay-2">
+            <span class="eyebrow">Informações</span>
+            <h2>Outros canais</h2>
+            <p>Prefere um contato mais direto? Estamos disponíveis pelos canais abaixo nos dias úteis, das 9h às 18h.</p>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Telefone</h4>
+                <p><a href="tel:+551140028922" style="color: var(--primary);">(11) 4002-8922</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <h4>E-mail</h4>
+                <p><a href="mailto:contato@nexus.com.br" style="color: var(--primary);">contato@nexus.com.br</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Endereço</h4>
+                <p>Av. Paulista, 1374 — 12º andar<br>São Paulo, SP — 01310-100</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M12 12h.01"/></svg>
+              </div>
+              <div>
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda a sexta, das 9h às 18h<br>Exceto feriados nacionais</p>
+              </div>
+            </div>
+
+            <!-- Action buttons -->
+            <div class="contact-actions">
+              <a
+                href="https://wa.me/5511940028922?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20Nexus."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp"
+                aria-label="Falar pelo WhatsApp"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+                WhatsApp
+              </a>
+
+              <a
+                href="mailto:contato@nexus.com.br?subject=Proposta de Projeto"
+                class="btn btn--outline"
+                aria-label="Enviar e-mail direto"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                Enviar E-mail
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         FAQ
+    ====================================================== -->
+    <section class="section section--alt" aria-labelledby="faq-title">
+      <div class="container--sm">
+        <div class="section-header animate-fade-up">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Perguntas frequentes</h2>
+          <p>Dúvidas comuns de quem está pensando em trabalhar com a gente.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+
+          <div class="card animate-fade-up delay-1" style="padding: var(--space-6);">
+            <h4 style="margin-bottom: var(--space-3);">Quanto tempo leva para ver resultados?</h4>
+            <p style="font-size: var(--text-sm);">Depende do serviço. Projetos de desenvolvimento web são entregues em 4 a 12 semanas. Estratégias de marketing digital geralmente mostram primeiros resultados em 30 a 60 dias, com crescimento sólido a partir de 3 meses.</p>
+          </div>
+
+          <div class="card animate-fade-up delay-2" style="padding: var(--space-6);">
+            <h4 style="margin-bottom: var(--space-3);">Como funciona o processo de trabalho?</h4>
+            <p style="font-size: var(--text-sm);">Começamos com uma reunião de diagnóstico para entender seus objetivos. Em seguida, elaboramos uma proposta personalizada com escopo, prazos e investimento. Após aprovação, iniciamos o projeto com etapas claras e comunicação constante.</p>
+          </div>
+
+          <div class="card animate-fade-up delay-3" style="padding: var(--space-6);">
+            <h4 style="margin-bottom: var(--space-3);">Atendem empresas de qualquer porte?</h4>
+            <p style="font-size: var(--text-sm);">Sim. Temos projetos para startups em fase inicial, empresas de médio porte e grandes corporações. Cada proposta é personalizada conforme o contexto e o orçamento do cliente.</p>
+          </div>
+
+          <div class="card animate-fade-up delay-4" style="padding: var(--space-6);">
+            <h4 style="margin-bottom: var(--space-3);">Vocês oferecem suporte após a entrega?</h4>
+            <p style="font-size: var(--text-sm);">Sim. Oferecemos planos de manutenção e suporte contínuo para todos os projetos. Além disso, clientes que contratam nossos serviços de marketing e SEO têm acompanhamento mensal com relatórios detalhados.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer" aria-label="Rodapé">
+    <div class="container">
+      <div class="footer__top">
+
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo" aria-label="Nexus — Início">
+            <div class="nav__logo-icon" aria-hidden="true">N</div>
+            Nexus
+          </a>
+          <p>Somos uma agência de estratégia digital focada em resultados reais. Ajudamos empresas a crescerem com tecnologia, design e marketing inteligente.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X / Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h5>Empresa</h5>
+          <nav class="footer__links" aria-label="Links da empresa">
+            <a href="about.html" class="footer__link">Sobre Nós</a>
+            <a href="#" class="footer__link">Blog</a>
+            <a href="#" class="footer__link">Carreiras</a>
+            <a href="contact.html" class="footer__link">Contato</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h5>Serviços</h5>
+          <nav class="footer__links" aria-label="Links de serviços">
+            <a href="#" class="footer__link">Design UI/UX</a>
+            <a href="#" class="footer__link">Desenvolvimento Web</a>
+            <a href="#" class="footer__link">Marketing Digital</a>
+            <a href="#" class="footer__link">SEO & Performance</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h5>Legal</h5>
+          <nav class="footer__links" aria-label="Links legais">
+            <a href="#" class="footer__link">Privacidade</a>
+            <a href="#" class="footer__link">Termos de Uso</a>
+            <a href="#" class="footer__link">Cookies</a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2024 Nexus. Todos os direitos reservados.</span>
+        <span>Feito com ♥ no Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
